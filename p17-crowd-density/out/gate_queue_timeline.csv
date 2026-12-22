@@ -1,0 +1,181 @@
+t_s,count,peak_density,max_rate_per_min,level,alerts,true_count,true_peak_density,true_level,true_alerts
+0.0,11.0,0.076,0.0,SAFE,,0.0,0.0,SAFE,
+0.5,11.9,0.076,0.0,SAFE,,0.0,0.0,SAFE,
+1.0,12.2,0.076,0.0,SAFE,,1.0,0.01,SAFE,
+1.5,12.6,0.075,0.0,SAFE,,1.0,0.009,SAFE,
+2.0,12.0,0.074,0.0,SAFE,,1.0,0.017,SAFE,
+2.5,11.9,0.074,0.0,SAFE,,1.0,0.024,SAFE,
+3.0,12.3,0.074,0.0,SAFE,,1.0,0.031,SAFE,
+3.5,11.9,0.078,0.0,SAFE,,1.0,0.037,SAFE,
+4.0,13.3,0.078,0.0,SAFE,,3.0,0.034,SAFE,
+4.5,13.5,0.074,0.0,SAFE,,3.0,0.031,SAFE,
+5.0,15.6,0.083,0.0,SAFE,,5.0,0.029,SAFE,
+5.5,14.8,0.1,0.0,SAFE,,5.0,0.036,SAFE,
+6.0,15.4,0.109,0.0,SAFE,,6.0,0.043,SAFE,
+6.5,16.7,0.106,0.0,SAFE,,8.0,0.039,SAFE,
+7.0,16.5,0.102,0.0,SAFE,,8.0,0.04,SAFE,
+7.5,17.9,0.098,0.0,SAFE,,9.0,0.054,SAFE,
+8.0,17.8,0.094,0.0,SAFE,,9.0,0.067,SAFE,
+8.5,19.5,0.094,0.0,SAFE,,9.0,0.071,SAFE,
+9.0,16.8,0.094,0.0,SAFE,,9.0,0.071,SAFE,
+9.5,17.1,0.093,0.0,SAFE,,9.0,0.074,SAFE,
+10.0,17.8,0.092,0.0,SAFE,,9.0,0.077,SAFE,
+10.5,17.7,0.111,0.0,SAFE,,9.0,0.097,SAFE,
+11.0,19.3,0.127,0.0,SAFE,,9.0,0.107,SAFE,
+11.5,17.7,0.137,0.0,SAFE,,8.0,0.108,SAFE,
+12.0,18.4,0.135,0.0,SAFE,,9.0,0.108,SAFE,
+12.5,17.6,0.13,0.0,SAFE,,9.0,0.118,SAFE,
+13.0,20.0,0.142,0.0,SAFE,,12.0,0.143,SAFE,
+13.5,19.2,0.155,0.0,SAFE,,11.0,0.157,SAFE,
+14.0,16.6,0.149,0.0,SAFE,,8.0,0.153,SAFE,
+14.5,15.7,0.14,0.0,SAFE,,7.0,0.141,SAFE,
+15.0,14.9,0.134,0.0,SAFE,,7.0,0.138,SAFE,
+15.5,15.6,0.13,0.0,SAFE,,7.0,0.136,SAFE,
+16.0,16.2,0.125,0.0,SAFE,,7.0,0.133,SAFE,
+16.5,16.9,0.121,0.0,SAFE,,8.0,0.131,SAFE,
+17.0,16.5,0.118,0.0,SAFE,,8.0,0.129,SAFE,
+17.5,18.3,0.127,0.0,SAFE,,9.0,0.122,SAFE,
+18.0,18.3,0.13,0.0,SAFE,,9.0,0.121,SAFE,
+18.5,18.0,0.141,0.0,SAFE,,10.0,0.128,SAFE,
+19.0,18.7,0.156,0.0,SAFE,,9.0,0.143,SAFE,
+19.5,18.0,0.166,0.0,SAFE,,9.0,0.157,SAFE,
+20.0,18.8,0.169,0.0,SAFE,,10.0,0.162,SAFE,
+20.5,15.4,0.158,0.0,SAFE,,7.0,0.149,SAFE,
+21.0,16.0,0.147,0.0,SAFE,,7.0,0.137,SAFE,
+21.5,16.0,0.138,0.0,SAFE,,9.0,0.126,SAFE,
+22.0,20.1,0.13,0.0,SAFE,,11.0,0.124,SAFE,
+22.5,20.2,0.122,0.0,SAFE,,11.0,0.131,SAFE,
+23.0,21.5,0.122,0.0,SAFE,,12.0,0.138,SAFE,
+23.5,25.0,0.131,0.0,SAFE,,15.0,0.153,SAFE,
+24.0,26.5,0.135,0.0,SAFE,,18.0,0.158,SAFE,
+24.5,28.4,0.153,0.0,SAFE,,19.0,0.154,SAFE,
+25.0,30.5,0.192,0.0,SAFE,,19.0,0.154,SAFE,
+25.5,31.4,0.22,0.0,SAFE,,22.0,0.185,SAFE,
+26.0,30.9,0.245,0.0,SAFE,,21.0,0.213,SAFE,
+26.5,33.0,0.256,0.0,SAFE,,21.0,0.222,SAFE,
+27.0,30.2,0.266,0.0,SAFE,,19.0,0.231,SAFE,
+27.5,30.3,0.265,0.0,SAFE,,21.0,0.229,SAFE,
+28.0,31.9,0.262,0.0,SAFE,,22.0,0.22,SAFE,
+28.5,32.7,0.259,0.0,SAFE,,23.0,0.219,SAFE,
+29.0,35.5,0.264,0.0,SAFE,,25.0,0.237,SAFE,
+29.5,33.3,0.266,0.0,SAFE,,24.0,0.235,SAFE,
+30.0,35.1,0.276,0.0,SAFE,,24.0,0.234,SAFE,
+30.5,36.7,0.325,0.0,SAFE,,27.0,0.273,SAFE,
+31.0,35.4,0.37,0.0,SAFE,,26.0,0.319,SAFE,
+31.5,34.3,0.393,0.0,SAFE,,30.0,0.353,SAFE,
+32.0,39.0,0.418,0.0,SAFE,,31.0,0.393,SAFE,
+32.5,40.5,0.437,0.0,SAFE,,31.0,0.412,SAFE,
+33.0,43.3,0.465,0.0,SAFE,,31.0,0.439,SAFE,
+33.5,38.2,0.476,0.0,SAFE,,31.0,0.454,SAFE,
+34.0,38.2,0.479,0.0,SAFE,,32.0,0.469,SAFE,
+34.5,39.7,0.481,0.0,SAFE,,33.0,0.483,SAFE,
+35.0,38.8,0.48,0.0,SAFE,,35.0,0.478,SAFE,
+35.5,44.7,0.475,0.0,SAFE,,36.0,0.482,SAFE,
+36.0,41.6,0.467,0.0,SAFE,,36.0,0.478,SAFE,
+36.5,43.1,0.461,0.0,SAFE,,37.0,0.482,SAFE,
+37.0,44.5,0.454,0.0,SAFE,,42.0,0.486,SAFE,
+37.5,47.5,0.45,0.0,SAFE,,44.0,0.489,SAFE,
+38.0,47.1,0.45,0.0,SAFE,,43.0,0.501,SAFE,
+38.5,50.9,0.452,0.0,SAFE,,47.0,0.521,SAFE,
+39.0,53.3,0.48,0.0,SAFE,,50.0,0.53,SAFE,
+39.5,53.7,0.516,0.0,SAFE,,51.0,0.53,SAFE,
+40.0,51.2,0.554,0.0,SAFE,,52.0,0.53,SAFE,
+40.5,53.8,0.59,0.0,SAFE,,51.0,0.562,SAFE,
+41.0,54.0,0.628,0.0,SAFE,,52.0,0.62,SAFE,
+41.5,51.8,0.65,0.0,SAFE,,53.0,0.665,SAFE,
+42.0,53.9,0.672,0.0,SAFE,,52.0,0.715,SAFE,
+42.5,54.3,0.698,0.0,SAFE,,50.0,0.761,SAFE,
+43.0,53.3,0.736,0.0,SAFE,,52.0,0.829,SAFE,
+43.5,59.5,0.784,0.0,SAFE,,55.0,0.891,SAFE,
+44.0,63.1,0.84,0.0,SAFE,,56.0,0.966,SAFE,
+44.5,58.2,0.877,0.0,SAFE,,58.0,1.044,SAFE,RISING: +2.2 people/m2 per minute | EARLY WARNING: overcrowded in ~79 s
+45.0,57.8,0.903,0.0,SAFE,,59.0,1.089,SAFE,RISING: +2.4 people/m2 per minute | EARLY WARNING: overcrowded in ~72 s
+45.5,55.4,0.922,0.0,SAFE,,59.0,1.139,SAFE,RISING: +2.6 people/m2 per minute | EARLY WARNING: overcrowded in ~65 s
+46.0,56.3,0.946,0.0,SAFE,,61.0,1.186,SAFE,RISING: +2.8 people/m2 per minute | EARLY WARNING: overcrowded in ~60 s
+46.5,59.8,0.973,0.0,SAFE,,61.0,1.22,SAFE,RISING: +3.0 people/m2 per minute | EARLY WARNING: overcrowded in ~55 s
+47.0,59.3,0.988,0.0,SAFE,,60.0,1.268,SAFE,RISING: +3.2 people/m2 per minute | EARLY WARNING: overcrowded in ~51 s
+47.5,62.7,1.01,2.608,SAFE,RISING: +2.6 people/m2 per minute | EARLY WARNING: overcrowded in ~69 s,67.0,1.313,SAFE,RISING: +3.4 people/m2 per minute | EARLY WARNING: overcrowded in ~48 s
+48.0,63.7,1.033,2.675,SAFE,RISING: +2.7 people/m2 per minute | EARLY WARNING: overcrowded in ~67 s,68.0,1.345,SAFE,RISING: +3.5 people/m2 per minute | EARLY WARNING: overcrowded in ~45 s
+48.5,67.0,1.059,2.737,SAFE,RISING: +2.7 people/m2 per minute | EARLY WARNING: overcrowded in ~64 s,71.0,1.384,SAFE,RISING: +3.7 people/m2 per minute | EARLY WARNING: overcrowded in ~43 s
+49.0,68.5,1.09,2.798,SAFE,RISING: +2.8 people/m2 per minute | EARLY WARNING: overcrowded in ~62 s,73.0,1.449,SAFE,RISING: +3.8 people/m2 per minute | EARLY WARNING: overcrowded in ~40 s
+49.5,68.2,1.114,2.855,SAFE,RISING: +2.9 people/m2 per minute | EARLY WARNING: overcrowded in ~61 s,74.0,1.528,SAFE,RISING: +4.0 people/m2 per minute | EARLY WARNING: overcrowded in ~38 s
+50.0,66.0,1.149,2.908,SAFE,RISING: +2.9 people/m2 per minute | EARLY WARNING: overcrowded in ~59 s,76.0,1.61,SAFE,RISING: +4.1 people/m2 per minute | EARLY WARNING: overcrowded in ~37 s
+50.5,68.8,1.203,2.963,SAFE,RISING: +3.0 people/m2 per minute | EARLY WARNING: overcrowded in ~57 s,73.0,1.693,SAFE,RISING: +4.3 people/m2 per minute | EARLY WARNING: overcrowded in ~35 s
+51.0,69.9,1.252,3.031,SAFE,RISING: +3.0 people/m2 per minute | EARLY WARNING: overcrowded in ~55 s,74.0,1.753,SAFE,RISING: +4.4 people/m2 per minute | EARLY WARNING: overcrowded in ~33 s
+51.5,76.0,1.305,3.116,SAFE,RISING: +3.1 people/m2 per minute | EARLY WARNING: overcrowded in ~53 s,72.0,1.808,SAFE,RISING: +4.5 people/m2 per minute | EARLY WARNING: overcrowded in ~31 s
+52.0,73.8,1.363,3.208,SAFE,RISING: +3.2 people/m2 per minute | EARLY WARNING: overcrowded in ~50 s,76.0,1.885,SAFE,RISING: +4.7 people/m2 per minute | EARLY WARNING: overcrowded in ~30 s
+52.5,76.4,1.42,3.308,SAFE,RISING: +3.3 people/m2 per minute | EARLY WARNING: overcrowded in ~48 s,76.0,1.955,SAFE,RISING: +4.9 people/m2 per minute | EARLY WARNING: overcrowded in ~27 s
+53.0,70.6,1.465,3.401,SAFE,RISING: +3.4 people/m2 per minute | EARLY WARNING: overcrowded in ~46 s,76.0,2.019,CAUTION,RISING: +5.0 people/m2 per minute | EARLY WARNING: overcrowded in ~25 s
+53.5,73.7,1.513,3.491,SAFE,RISING: +3.5 people/m2 per minute | EARLY WARNING: overcrowded in ~44 s,77.0,2.07,CAUTION,RISING: +5.2 people/m2 per minute | EARLY WARNING: overcrowded in ~23 s
+54.0,73.2,1.542,3.573,SAFE,RISING: +3.6 people/m2 per minute | EARLY WARNING: overcrowded in ~43 s,78.0,2.117,CAUTION,RISING: +5.3 people/m2 per minute | EARLY WARNING: overcrowded in ~21 s
+54.5,79.3,1.577,3.659,SAFE,RISING: +3.7 people/m2 per minute | EARLY WARNING: overcrowded in ~40 s,82.0,2.168,CAUTION,RISING: +5.6 people/m2 per minute | EARLY WARNING: overcrowded in ~20 s
+55.0,76.6,1.622,3.849,SAFE,RISING: +3.8 people/m2 per minute | EARLY WARNING: overcrowded in ~37 s,84.0,2.241,CAUTION,RISING: +5.8 people/m2 per minute | EARLY WARNING: overcrowded in ~18 s
+55.5,79.4,1.675,4.042,SAFE,RISING: +4.0 people/m2 per minute | EARLY WARNING: overcrowded in ~35 s,87.0,2.3,CAUTION,RISING: +6.1 people/m2 per minute | EARLY WARNING: overcrowded in ~17 s
+56.0,82.3,1.739,4.235,SAFE,RISING: +4.2 people/m2 per minute | EARLY WARNING: overcrowded in ~32 s,88.0,2.362,CAUTION,RISING: +6.3 people/m2 per minute | EARLY WARNING: overcrowded in ~16 s
+56.5,83.1,1.806,4.425,SAFE,RISING: +4.4 people/m2 per minute | EARLY WARNING: overcrowded in ~30 s,89.0,2.42,CAUTION,RISING: +6.5 people/m2 per minute | EARLY WARNING: overcrowded in ~15 s
+57.0,89.0,1.863,4.609,SAFE,RISING: +4.6 people/m2 per minute | EARLY WARNING: overcrowded in ~28 s,90.0,2.464,CAUTION,RISING: +6.7 people/m2 per minute | EARLY WARNING: overcrowded in ~14 s
+57.5,92.6,1.921,4.785,SAFE,RISING: +4.8 people/m2 per minute | EARLY WARNING: overcrowded in ~26 s,89.0,2.488,CAUTION,RISING: +6.9 people/m2 per minute | EARLY WARNING: overcrowded in ~13 s
+58.0,87.3,1.959,4.944,SAFE,RISING: +4.9 people/m2 per minute | EARLY WARNING: overcrowded in ~25 s,87.0,2.538,CAUTION,RISING: +7.0 people/m2 per minute | EARLY WARNING: overcrowded in ~13 s
+58.5,90.0,2.007,5.084,CAUTION,RISING: +5.1 people/m2 per minute | EARLY WARNING: overcrowded in ~24 s,89.0,2.61,CAUTION,RISING: +7.1 people/m2 per minute | EARLY WARNING: overcrowded in ~12 s
+59.0,94.5,2.078,5.21,CAUTION,RISING: +5.2 people/m2 per minute | EARLY WARNING: overcrowded in ~23 s,92.0,2.668,CAUTION,RISING: +7.2 people/m2 per minute | EARLY WARNING: overcrowded in ~12 s
+59.5,96.1,2.135,5.318,CAUTION,RISING: +5.3 people/m2 per minute | EARLY WARNING: overcrowded in ~22 s,97.0,2.721,CAUTION,RISING: +7.3 people/m2 per minute | EARLY WARNING: overcrowded in ~11 s
+60.0,97.1,2.192,5.399,CAUTION,RISING: +5.4 people/m2 per minute | EARLY WARNING: overcrowded in ~21 s,99.0,2.778,CAUTION,RISING: +7.3 people/m2 per minute | EARLY WARNING: overcrowded in ~11 s
+60.5,90.6,2.239,5.452,CAUTION,RISING: +5.5 people/m2 per minute | EARLY WARNING: overcrowded in ~21 s,99.0,2.831,CAUTION,RISING: +7.3 people/m2 per minute | EARLY WARNING: overcrowded in ~10 s
+61.0,95.7,2.311,5.488,CAUTION,RISING: +5.5 people/m2 per minute | EARLY WARNING: overcrowded in ~20 s,99.0,2.879,CAUTION,RISING: +7.4 people/m2 per minute | EARLY WARNING: overcrowded in ~10 s
+61.5,96.6,2.392,5.507,CAUTION,RISING: +5.5 people/m2 per minute | EARLY WARNING: overcrowded in ~20 s,101.0,2.95,CAUTION,RISING: +7.3 people/m2 per minute | EARLY WARNING: overcrowded in ~9 s
+62.0,100.3,2.447,5.518,CAUTION,RISING: +5.5 people/m2 per minute | EARLY WARNING: overcrowded in ~18 s,101.0,3.014,CAUTION,RISING: +7.3 people/m2 per minute | EARLY WARNING: overcrowded in ~9 s
+62.5,100.7,2.519,5.513,CAUTION,RISING: +5.5 people/m2 per minute | EARLY WARNING: overcrowded in ~17 s,104.0,3.083,CAUTION,RISING: +7.3 people/m2 per minute | EARLY WARNING: overcrowded in ~8 s
+63.0,103.6,2.601,5.496,CAUTION,RISING: +5.5 people/m2 per minute | EARLY WARNING: overcrowded in ~16 s,104.0,3.137,CAUTION,RISING: +7.2 people/m2 per minute | EARLY WARNING: overcrowded in ~7 s
+63.5,110.0,2.676,5.52,CAUTION,RISING: +5.5 people/m2 per minute | EARLY WARNING: overcrowded in ~14 s,108.0,3.221,CAUTION,RISING: +7.1 people/m2 per minute | EARLY WARNING: overcrowded in ~7 s
+64.0,97.2,2.696,5.667,CAUTION,RISING: +5.7 people/m2 per minute | EARLY WARNING: overcrowded in ~14 s,110.0,3.29,CAUTION,RISING: +7.1 people/m2 per minute | EARLY WARNING: overcrowded in ~6 s
+64.5,104.3,2.745,5.818,CAUTION,RISING: +5.8 people/m2 per minute | EARLY WARNING: overcrowded in ~13 s,110.0,3.336,CAUTION,RISING: +7.1 people/m2 per minute | EARLY WARNING: overcrowded in ~6 s
+65.0,113.1,2.814,5.975,CAUTION,RISING: +6.0 people/m2 per minute | EARLY WARNING: overcrowded in ~12 s,109.0,3.387,CAUTION,RISING: +7.2 people/m2 per minute | EARLY WARNING: overcrowded in ~5 s
+65.5,110.4,2.868,6.126,CAUTION,RISING: +6.1 people/m2 per minute | EARLY WARNING: overcrowded in ~11 s,111.0,3.443,CAUTION,RISING: +7.3 people/m2 per minute | EARLY WARNING: overcrowded in ~5 s
+66.0,113.4,2.944,6.275,CAUTION,RISING: +6.3 people/m2 per minute | EARLY WARNING: overcrowded in ~10 s,111.0,3.485,CAUTION,RISING: +7.4 people/m2 per minute | EARLY WARNING: overcrowded in ~4 s
+66.5,107.6,2.989,6.412,CAUTION,RISING: +6.4 people/m2 per minute | EARLY WARNING: overcrowded in ~9 s,111.0,3.524,CAUTION,RISING: +7.4 people/m2 per minute | EARLY WARNING: overcrowded in ~4 s
+67.0,105.7,3.038,6.538,CAUTION,RISING: +6.5 people/m2 per minute | EARLY WARNING: overcrowded in ~9 s,113.0,3.569,CAUTION,RISING: +7.4 people/m2 per minute | EARLY WARNING: overcrowded in ~3 s
+67.5,111.5,3.065,6.638,CAUTION,RISING: +6.6 people/m2 per minute | EARLY WARNING: overcrowded in ~8 s,116.0,3.618,CAUTION,RISING: +7.5 people/m2 per minute | EARLY WARNING: overcrowded in ~3 s
+68.0,121.1,3.123,6.73,CAUTION,RISING: +6.7 people/m2 per minute | EARLY WARNING: overcrowded in ~8 s,120.0,3.664,CAUTION,RISING: +7.5 people/m2 per minute | EARLY WARNING: overcrowded in ~3 s
+68.5,122.2,3.185,6.813,CAUTION,RISING: +6.8 people/m2 per minute | EARLY WARNING: overcrowded in ~7 s,124.0,3.715,CAUTION,RISING: +7.5 people/m2 per minute | EARLY WARNING: overcrowded in ~2 s
+69.0,128.7,3.276,6.901,CAUTION,RISING: +6.9 people/m2 per minute | EARLY WARNING: overcrowded in ~6 s,127.0,3.744,CAUTION,RISING: +7.5 people/m2 per minute | EARLY WARNING: overcrowded in ~2 s
+69.5,123.0,3.338,6.981,CAUTION,RISING: +7.0 people/m2 per minute | EARLY WARNING: overcrowded in ~6 s,128.0,3.771,CAUTION,RISING: +7.4 people/m2 per minute | EARLY WARNING: overcrowded in ~2 s
+70.0,123.0,3.378,7.042,CAUTION,RISING: +7.0 people/m2 per minute | EARLY WARNING: overcrowded in ~5 s,131.0,3.805,CAUTION,RISING: +7.4 people/m2 per minute | EARLY WARNING: overcrowded in ~2 s
+70.5,124.8,3.444,7.094,CAUTION,RISING: +7.1 people/m2 per minute | EARLY WARNING: overcrowded in ~5 s,130.0,3.827,CAUTION,RISING: +7.3 people/m2 per minute | EARLY WARNING: overcrowded in ~1 s
+71.0,120.4,3.48,7.127,CAUTION,RISING: +7.1 people/m2 per minute | EARLY WARNING: overcrowded in ~4 s,130.0,3.847,CAUTION,RISING: +7.2 people/m2 per minute | EARLY WARNING: overcrowded in ~1 s
+71.5,128.8,3.514,7.146,CAUTION,RISING: +7.1 people/m2 per minute | EARLY WARNING: overcrowded in ~4 s,135.0,3.883,CAUTION,RISING: +7.1 people/m2 per minute | EARLY WARNING: overcrowded in ~1 s
+72.0,145.8,3.594,7.173,CAUTION,RISING: +7.2 people/m2 per minute | EARLY WARNING: overcrowded in ~3 s,135.0,3.916,CAUTION,RISING: +6.9 people/m2 per minute | EARLY WARNING: overcrowded in ~1 s
+72.5,145.1,3.653,7.198,CAUTION,RISING: +7.2 people/m2 per minute | EARLY WARNING: overcrowded in ~3 s,138.0,3.947,CAUTION,RISING: +6.8 people/m2 per minute | EARLY WARNING: overcrowded in ~0 s
+73.0,151.2,3.728,7.226,CAUTION,RISING: +7.2 people/m2 per minute | EARLY WARNING: overcrowded in ~2 s,143.0,3.983,CAUTION,RISING: +6.6 people/m2 per minute | EARLY WARNING: overcrowded in ~0 s
+73.5,144.5,3.769,7.232,CAUTION,RISING: +7.2 people/m2 per minute | EARLY WARNING: overcrowded in ~2 s,145.0,4.017,OVERCROWDED,RISING: +6.5 people/m2 per minute
+74.0,148.4,3.79,7.212,CAUTION,RISING: +7.2 people/m2 per minute | EARLY WARNING: overcrowded in ~2 s,153.0,4.031,OVERCROWDED,RISING: +6.3 people/m2 per minute
+74.5,151.5,3.829,7.175,CAUTION,RISING: +7.2 people/m2 per minute | EARLY WARNING: overcrowded in ~1 s,155.0,4.052,OVERCROWDED,RISING: +6.2 people/m2 per minute
+75.0,152.4,3.836,7.121,CAUTION,RISING: +7.1 people/m2 per minute | EARLY WARNING: overcrowded in ~1 s,156.0,4.063,OVERCROWDED,RISING: +6.0 people/m2 per minute
+75.5,144.9,3.816,7.026,CAUTION,RISING: +7.0 people/m2 per minute | EARLY WARNING: overcrowded in ~2 s,159.0,4.082,OVERCROWDED,RISING: +5.8 people/m2 per minute
+76.0,145.7,3.817,6.9,CAUTION,RISING: +6.9 people/m2 per minute | EARLY WARNING: overcrowded in ~2 s,161.0,4.09,OVERCROWDED,RISING: +5.6 people/m2 per minute
+76.5,152.9,3.809,6.735,CAUTION,RISING: +6.7 people/m2 per minute | EARLY WARNING: overcrowded in ~2 s,163.0,4.098,OVERCROWDED,RISING: +5.9 people/m2 per minute
+77.0,162.0,3.842,6.562,CAUTION,RISING: +6.6 people/m2 per minute | EARLY WARNING: overcrowded in ~1 s,163.0,4.114,OVERCROWDED,RISING: +6.3 people/m2 per minute
+77.5,152.6,3.833,6.372,CAUTION,RISING: +6.4 people/m2 per minute | EARLY WARNING: overcrowded in ~2 s,163.0,4.137,OVERCROWDED,RISING: +6.7 people/m2 per minute
+78.0,157.5,3.858,6.19,CAUTION,RISING: +6.2 people/m2 per minute | EARLY WARNING: overcrowded in ~1 s,165.0,4.176,OVERCROWDED,RISING: +7.0 people/m2 per minute
+78.5,154.3,3.843,5.994,CAUTION,RISING: +6.0 people/m2 per minute | EARLY WARNING: overcrowded in ~2 s,164.0,4.228,OVERCROWDED,RISING: +7.4 people/m2 per minute
+79.0,161.7,3.846,5.797,CAUTION,RISING: +5.8 people/m2 per minute | EARLY WARNING: overcrowded in ~2 s,167.0,4.26,OVERCROWDED,RISING: +7.7 people/m2 per minute
+79.5,164.8,3.846,5.862,CAUTION,RISING: +5.9 people/m2 per minute | EARLY WARNING: overcrowded in ~2 s,171.0,4.263,OVERCROWDED,RISING: +8.0 people/m2 per minute
+80.0,166.8,3.855,6.078,CAUTION,RISING: +6.1 people/m2 per minute | EARLY WARNING: overcrowded in ~2 s,173.0,4.265,OVERCROWDED,RISING: +8.3 people/m2 per minute
+80.5,166.9,3.884,6.319,CAUTION,RISING: +6.3 people/m2 per minute | EARLY WARNING: overcrowded in ~1 s,174.0,4.268,OVERCROWDED,RISING: +8.6 people/m2 per minute
+81.0,173.8,3.9,6.583,CAUTION,RISING: +6.6 people/m2 per minute | EARLY WARNING: overcrowded in ~1 s,173.0,4.262,OVERCROWDED,RISING: +9.0 people/m2 per minute
+81.5,166.7,3.919,6.843,CAUTION,RISING: +6.8 people/m2 per minute | EARLY WARNING: overcrowded in ~1 s,175.0,4.256,OVERCROWDED,RISING: +9.3 people/m2 per minute
+82.0,173.0,3.961,7.099,CAUTION,RISING: +7.1 people/m2 per minute | EARLY WARNING: overcrowded in ~1 s,175.0,4.251,OVERCROWDED,RISING: +9.6 people/m2 per minute
+82.5,174.9,3.969,7.358,CAUTION,RISING: +7.4 people/m2 per minute | EARLY WARNING: overcrowded in ~0 s,177.0,4.254,OVERCROWDED,RISING: +10.0 people/m2 per minute
+83.0,174.1,4.003,7.605,OVERCROWDED,RISING: +7.6 people/m2 per minute,181.0,4.258,OVERCROWDED,RISING: +10.3 people/m2 per minute
+83.5,178.3,4.013,7.85,OVERCROWDED,RISING: +7.8 people/m2 per minute,185.0,4.252,OVERCROWDED,RISING: +10.6 people/m2 per minute
+84.0,170.7,4.007,8.095,OVERCROWDED,RISING: +8.1 people/m2 per minute,191.0,4.264,OVERCROWDED,RISING: +10.9 people/m2 per minute
+84.5,177.0,4.038,8.323,OVERCROWDED,RISING: +8.3 people/m2 per minute,188.0,4.284,OVERCROWDED,RISING: +11.2 people/m2 per minute
+85.0,173.8,4.034,8.529,OVERCROWDED,RISING: +8.5 people/m2 per minute,193.0,4.377,OVERCROWDED,RISING: +11.4 people/m2 per minute
+85.5,177.7,4.027,8.724,OVERCROWDED,RISING: +8.7 people/m2 per minute,194.0,4.492,OVERCROWDED,RISING: +11.6 people/m2 per minute
+86.0,181.1,4.016,8.916,OVERCROWDED,RISING: +8.9 people/m2 per minute,196.0,4.626,OVERCROWDED,RISING: +11.9 people/m2 per minute
+86.5,177.1,4.014,9.083,OVERCROWDED,RISING: +9.1 people/m2 per minute,200.0,4.739,OVERCROWDED,RISING: +12.1 people/m2 per minute
+87.0,185.1,4.019,9.221,OVERCROWDED,RISING: +9.2 people/m2 per minute,202.0,4.853,OVERCROWDED,RISING: +12.3 people/m2 per minute
+87.5,183.5,4.034,9.33,OVERCROWDED,RISING: +9.3 people/m2 per minute,201.0,4.948,OVERCROWDED,RISING: +12.5 people/m2 per minute
+88.0,179.6,4.077,9.425,OVERCROWDED,RISING: +9.4 people/m2 per minute,203.0,5.054,OVERCROWDED,RISING: +12.6 people/m2 per minute
+88.5,192.5,4.155,9.516,OVERCROWDED,RISING: +9.5 people/m2 per minute,206.0,5.16,OVERCROWDED,RISING: +12.8 people/m2 per minute
+89.0,192.9,4.217,9.596,OVERCROWDED,RISING: +9.6 people/m2 per minute,206.0,5.249,OVERCROWDED,RISING: +12.9 people/m2 per minute
+89.5,194.5,4.325,9.693,OVERCROWDED,RISING: +9.7 people/m2 per minute,204.0,5.322,OVERCROWDED,RISING: +13.0 people/m2 per minute
