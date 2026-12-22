@@ -1,0 +1,8 @@
+court found: automatic (14 lines, 9000 hypotheses), confidence 0.92
+-> results_set2/out/basketball/view_000_overlay.jpg, _topdown.jpg, _tactical.png, _homography.json
+court found: automatic (14 lines, 9000 hypotheses), confidence 0.60
+-> results_set2/out/basketball/view_001_overlay.jpg, _topdown.jpg, _tactical.png, _homography.json
+court found: automatic (14 lines, 6360 hypotheses), confidence 0.92
+-> results_set2/out/futsal/view_000_overlay.jpg, _topdown.jpg, _tactical.png, _homography.json
+court found: automatic (14 lines, 6880 hypotheses), confidence 0.94
+-> results_set2/out/futsal/view_001_overlay.jpg, _topdown.jpg, _tactical.png, _homography.json
