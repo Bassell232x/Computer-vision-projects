@@ -1,0 +1,45 @@
+{
+ "photos": [
+  "results_set2/inputs/ghost/scene_000_0.jpg",
+  "results_set2/inputs/ghost/scene_000_1.jpg",
+  "results_set2/inputs/ghost/scene_000_2.jpg"
+ ],
+ "exposure_times": [
+  0.00010833486157935113,
+  0.0004333394463174045,
+  0.001733357785269618
+ ],
+ "shifts_px": [
+  [
+   -6,
+   -1
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   -2,
+   6
+  ]
+ ],
+ "response": "parametric",
+ "response_consistency": {
+  "parametric": 0.03583134008321487,
+  "parametric-linear": 0.04750024955665122,
+  "debevec": 0.04624206135929576
+ },
+ "dynamic_range": 2898.6,
+ "stops": 11.5,
+ "clipped_share_per_shot": [
+  0.0134,
+  0.034,
+  0.7881
+ ],
+ "clipped_share_after": {
+  "reinhard": 0.0121,
+  "durand": 0.0112,
+  "fusion": 0.0191
+ },
+ "seconds": 7.81
+}

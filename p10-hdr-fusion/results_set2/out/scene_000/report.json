@@ -1,0 +1,45 @@
+{
+ "photos": [
+  "results_set2/inputs/scenes/scene_000_0.jpg",
+  "results_set2/inputs/scenes/scene_000_1.jpg",
+  "results_set2/inputs/scenes/scene_000_2.jpg"
+ ],
+ "exposure_times": [
+  0.00010886572999879718,
+  0.0004354629199951887,
+  0.0017418516799807549
+ ],
+ "shifts_px": [
+  [
+   -5,
+   -1
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   4,
+   1
+  ]
+ ],
+ "response": "parametric",
+ "response_consistency": {
+  "parametric": 0.028515683308417472,
+  "parametric-linear": 0.03320864423361769,
+  "debevec": 0.03202704360138231
+ },
+ "dynamic_range": 1917.6,
+ "stops": 10.9,
+ "clipped_share_per_shot": [
+  0.0046,
+  0.0295,
+  0.8223
+ ],
+ "clipped_share_after": {
+  "reinhard": 0.0083,
+  "durand": 0.0122,
+  "fusion": 0.0265
+ },
+ "seconds": 4.82
+}
