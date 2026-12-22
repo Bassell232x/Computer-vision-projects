@@ -1,0 +1,8 @@
+word_01.png	درس
+word_02.png	خبز
+word_03.png	نار
+word_04.png	قمر
+word_05.png	موز
+word_06.png	مطر
+word_07.png	بيت
+word_08.png	نيل

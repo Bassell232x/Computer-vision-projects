@@ -1,0 +1,16 @@
+word_01.png: 3 letters (right to left: dal 71%, reh 100%, seen 98%)
+   raw reading: درس    closest lexicon word: درس
+word_02.png: 3 letters (right to left: khah 100%, beh 100%, zain 100%)
+   raw reading: خبز    closest lexicon word: خبز
+word_03.png: 3 letters (right to left: noon 100%, alef 100%, reh 99%)
+   raw reading: نار    closest lexicon word: نار
+word_04.png: 3 letters (right to left: qaf 100%, meem 100%, reh 66%)
+   raw reading: قمر    closest lexicon word: قمر
+word_05.png: 3 letters (right to left: meem 100%, waw 100%, zain 100%)
+   raw reading: موز    closest lexicon word: موز
+word_06.png: 3 letters (right to left: meem 100%, tah 100%, reh 98%)
+   raw reading: مطر    closest lexicon word: مطر
+word_07.png: 3 letters (right to left: beh 81%, yeh 100%, teh 94%)
+   raw reading: بيت    closest lexicon word: بيت
+word_08.png: 3 letters (right to left: noon 98%, yeh 100%, lam 100%)
+   raw reading: نيل    closest lexicon word: نيل
