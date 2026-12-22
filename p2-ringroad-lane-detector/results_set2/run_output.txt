@@ -1,0 +1,6 @@
+180 frames in 3.4s (53 fps incl. drawing/encoding); departure warning on 61 frames
+-> results_set2/out/day_2026_lanes.mp4
+-> results_set2/out/day_2026_log.csv
+180 frames in 4.5s (40 fps incl. drawing/encoding); departure warning on 85 frames
+-> results_set2/out/night_2027_lanes.mp4
+-> results_set2/out/night_2027_log.csv

@@ -1,0 +1,8 @@
+Scanning 6 image(s) -> results_set2/out/
+  id_000.jpg                     hough      conf 1.00 -> id_000_scan.png 910x585
+  id_001.jpg                     contour    conf 1.00 -> id_001_scan.png 894x537
+  id_002.jpg                     hough      conf 1.00 -> id_002_scan.png 1184x730
+  id_003.jpg                     hough      conf 1.00 -> id_003_scan.png 1251x801
+  id_005.jpg                     hough      conf 1.00 -> id_005_scan.png 1068x682
+  page_thumb_004.jpg             contour    conf 1.00 -> page_thumb_004_scan.png 755x1086
+PDF (image-only, 6 pages) -> results_set2/out/scans.pdf
