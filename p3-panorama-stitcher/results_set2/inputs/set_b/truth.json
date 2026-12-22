@@ -1,0 +1,46 @@
+{
+  "focal_px": 1065.14,
+  "hfov_deg": 62.0,
+  "overlap": 0.4,
+  "order_left_to_right": [
+    "IMG_02.jpg",
+    "IMG_04.jpg",
+    "IMG_01.jpg",
+    "IMG_00.jpg",
+    "IMG_03.jpg",
+    "IMG_05.jpg"
+  ],
+  "shots": [
+    {
+      "file": "IMG_02.jpg",
+      "yaw_deg": -93.237,
+      "gain": 0.825
+    },
+    {
+      "file": "IMG_04.jpg",
+      "yaw_deg": -55.386,
+      "gain": 1.195
+    },
+    {
+      "file": "IMG_01.jpg",
+      "yaw_deg": -17.444,
+      "gain": 0.838
+    },
+    {
+      "file": "IMG_00.jpg",
+      "yaw_deg": 19.251,
+      "gain": 0.785
+    },
+    {
+      "file": "IMG_03.jpg",
+      "yaw_deg": 55.816,
+      "gain": 0.91
+    },
+    {
+      "file": "IMG_05.jpg",
+      "yaw_deg": 92.32,
+      "gain": 1.141
+    }
+  ],
+  "distractor": "IMG_99.jpg"
+}

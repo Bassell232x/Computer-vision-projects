@@ -1,0 +1,54 @@
+Images (5):
+  [0] IMG_00.jpg                    1494 keypoints
+  [1] IMG_01.jpg                    1134 keypoints
+  [2] IMG_02.jpg                    1402 keypoints
+  [3] IMG_03.jpg                    1389 keypoints (reference)
+  [4] IMG_04.jpg                    1617 keypoints
+
+Inlier matches per pair (blank = not a reliable overlap):
+           0     1     2     3     4
+    0          180                  
+    1    180                78      
+    2                      184   246
+    3           78   184            
+    4                246            
+
+Spanning tree edges : [(2, 4), (2, 3), (0, 1), (1, 3)]
+Detected order (L->R): IMG_00.jpg -> IMG_01.jpg -> IMG_03.jpg -> IMG_02.jpg -> IMG_04.jpg
+Projection          : cylindrical (focal estimate 1066 px)
+Alignment RMS       : 0.40 px after chaining -> 0.40 px after global refinement
+Exposure gains      : [0.857, 1.097, 0.897, 1.093, 0.844] (in order [0, 1, 3, 2, 4])
+Canvas 4184x989, cropped to 4023x822
+Timings: features 2.78s, registration 4.14s, warping 0.67s, blending 1.58s
+
+Panorama -> results_set2/out/set_a_panorama.jpg  (9.3s total)
+Debug figures -> results_set2/out/debug_a/
+Images (7):
+  [0] IMG_00.jpg                    1061 keypoints
+  [1] IMG_01.jpg                    1694 keypoints (reference)
+  [2] IMG_02.jpg                    1459 keypoints
+  [3] IMG_03.jpg                    1771 keypoints
+  [4] IMG_04.jpg                    1946 keypoints
+  [5] IMG_05.jpg                    2783 keypoints
+  [6] IMG_99.jpg                     820 keypoints (DISCARDED: no reliable overlap)
+
+Inlier matches per pair (blank = not a reliable overlap):
+           0     1     2     3     4     5     6
+    0          108          75                  
+    1    108                     194            
+    2                            209            
+    3     75                           452      
+    4          194   209                        
+    5                      452                  
+    6                                           
+
+Spanning tree edges : [(3, 5), (2, 4), (1, 4), (0, 1), (0, 3)]
+Detected order (L->R): IMG_02.jpg -> IMG_04.jpg -> IMG_01.jpg -> IMG_00.jpg -> IMG_03.jpg -> IMG_05.jpg
+Projection          : cylindrical (focal estimate 1056 px)
+Alignment RMS       : 0.77 px after chaining -> 0.77 px after global refinement
+Exposure gains      : [1.093, 0.833, 1.053, 1.068, 1.006, 0.835] (in order [2, 4, 1, 0, 3, 5])
+Canvas 4634x1135, cropped to 4038x718
+Timings: features 4.17s, registration 11.51s, warping 0.76s, blending 2.54s
+
+Panorama -> results_set2/out/set_b_panorama.jpg  (19.1s total)
+Debug figures -> results_set2/out/debug_b/
