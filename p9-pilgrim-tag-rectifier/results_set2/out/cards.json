@@ -1,0 +1,182 @@
+[
+ {
+  "photo": "id_000.jpg",
+  "outputs": [
+   "id_000_natural.jpg",
+   "id_000_readable.png"
+  ],
+  "corners": [
+   [
+    660.9,
+    576.5
+   ],
+   [
+    1018.2,
+    1132.9
+   ],
+   [
+    664.2,
+    1361.0
+   ],
+   [
+    310.8,
+    796.5
+   ]
+  ],
+  "aspect": 1.585,
+  "kind": "id",
+  "confidence": 1.0,
+  "method": "lines+refined",
+  "rotated": 0
+ },
+ {
+  "photo": "id_002.jpg",
+  "outputs": [
+   "id_002_natural.jpg",
+   "id_002_readable.png"
+  ],
+  "corners": [
+   [
+    788.8,
+    501.0
+   ],
+   [
+    655.7,
+    1187.9
+   ],
+   [
+    213.0,
+    1099.8
+   ],
+   [
+    359.1,
+    413.8
+   ]
+  ],
+  "aspect": 1.585,
+  "kind": "id",
+  "confidence": 0.875,
+  "method": "lines+refined",
+  "rotated": 0
+ },
+ {
+  "photo": "id_004.jpg",
+  "outputs": [
+   "id_004_natural.jpg",
+   "id_004_readable.png"
+  ],
+  "corners": [
+   [
+    658.2,
+    274.4
+   ],
+   [
+    1269.4,
+    565.5
+   ],
+   [
+    1071.2,
+    915.6
+   ],
+   [
+    486.5,
+    656.7
+   ]
+  ],
+  "aspect": 1.585,
+  "kind": "id",
+  "confidence": 0.85,
+  "method": "lines+refined",
+  "rotated": 0
+ },
+ {
+  "photo": "tag_001.jpg",
+  "outputs": [
+   "tag_001_natural.jpg",
+   "tag_001_readable.png"
+  ],
+  "corners": [
+   [
+    416.6,
+    706.0
+   ],
+   [
+    979.6,
+    296.3
+   ],
+   [
+    1245.8,
+    687.7
+   ],
+   [
+    643.4,
+    1043.2
+   ]
+  ],
+  "aspect": 1.719,
+  "kind": "tag",
+  "confidence": 0.9,
+  "method": "lines+refined",
+  "rotated": 0
+ },
+ {
+  "photo": "tag_003.jpg",
+  "outputs": [
+   "tag_003_natural.jpg",
+   "tag_003_readable.png"
+  ],
+  "corners": [
+   [
+    687.3,
+    160.5
+   ],
+   [
+    1434.4,
+    746.7
+   ],
+   [
+    1096.6,
+    1036.3
+   ],
+   [
+    459.1,
+    535.9
+   ]
+  ],
+  "aspect": 1.99,
+  "kind": "other",
+  "confidence": 0.925,
+  "method": "lines+refined",
+  "rotated": 0
+ },
+ {
+  "photo": "tag_005.jpg",
+  "outputs": [
+   "tag_005_natural.jpg",
+   "tag_005_readable.png"
+  ],
+  "corners": [
+   [
+    333.2,
+    534.5
+   ],
+   [
+    736.0,
+    291.8
+   ],
+   [
+    918.8,
+    519.3
+   ],
+   [
+    502.7,
+    791.0
+   ]
+  ],
+  "aspect": 1.585,
+  "kind": "id",
+  "confidence": 0.575,
+  "method": "lines+refined",
+  "rotated": 0
+ }
+]

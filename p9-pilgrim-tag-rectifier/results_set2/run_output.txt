@@ -1,0 +1,7 @@
+id_000.jpg                   id    aspect 1.59  confidence 1.00  (lines+refined)
+id_002.jpg                   id    aspect 1.59  confidence 0.88  (lines+refined)
+id_004.jpg                   id    aspect 1.59  confidence 0.85  (lines+refined)
+tag_001.jpg                  tag   aspect 1.72  confidence 0.90  (lines+refined)
+tag_003.jpg                  other aspect 1.99  confidence 0.93  (lines+refined)
+tag_005.jpg                  id    aspect 1.59  confidence 0.57  (lines+refined)
+-> results_set2/out/  (6 of 6 cards rectified)
