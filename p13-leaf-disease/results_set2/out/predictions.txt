@@ -1,0 +1,8 @@
+01_plantvillage_Tomato___Spider_mites_Two-spotted_spider_mite.jpg: spider mites 83%, leaf mold 9%, mosaic virus 5%
+02_plantvillage_Tomato___Tomato_Yellow_Leaf_Curl_Virus.jpg: yellow leaf curl virus 100%, mosaic virus 0%, spider mites 0%
+03_plantvillage_Tomato___Septoria_leaf_spot.jpg: septoria leaf spot 95%, leaf mold 5%, target spot 0%
+04_plantvillage_Tomato___Bacterial_spot.jpg: bacterial spot 100%, early blight 0%, target spot 0%
+05_plantvillage_Tomato___Late_blight.jpg: late blight 100%, bacterial spot 0%, yellow leaf curl virus 0%
+06_plantvillage_Tomato___Tomato_Yellow_Leaf_Curl_Virus.jpg: yellow leaf curl virus 100%, bacterial spot 0%, early blight 0%
+07_plantdoc_Tomato_leaf_yellow_virus.jpg: septoria leaf spot 71%, late blight 26%, bacterial spot 2%
+08_plantdoc_Tomato_leaf_mosaic_virus.jpg: early blight 42%, bacterial spot 31%, septoria leaf spot 13%
