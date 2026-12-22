@@ -1,0 +1,6 @@
+coins_000.jpg             17 coins     8.50 EGP   (4 x 1 EGP, 8 x 25 PT, 5 x 50 PT)
+coins_001.jpg              9 coins     4.25 EGP   (2 x 1 EGP, 5 x 25 PT, 2 x 50 PT)
+coins_002.jpg             11 coins     6.50 EGP   (4 x 1 EGP, 4 x 25 PT, 3 x 50 PT)
+coins_003.jpg              7 coins     4.25 EGP   (3 x 1 EGP, 3 x 25 PT, 1 x 50 PT)
+ALL                                  23.50 EGP
+annotated images + JSON -> results_set2/out/

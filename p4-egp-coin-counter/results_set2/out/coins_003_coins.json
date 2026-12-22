@@ -1,0 +1,122 @@
+{
+  "image": "coins_003.jpg",
+  "total_egp": 4.25,
+  "counts": {
+    "1 EGP": 3,
+    "25 PT": 3,
+    "50 PT": 1
+  },
+  "warning": "",
+  "px_per_mm": 5.366,
+  "card_corners": [
+    [
+      700.0999755859375,
+      81.9000015258789
+    ],
+    [
+      1147.4000244140625,
+      230.39999389648438
+    ],
+    [
+      1056.800048828125,
+      495.3999938964844
+    ],
+    [
+      608.2000122070312,
+      351.0
+    ]
+  ],
+  "coins": [
+    {
+      "denomination": "1egp",
+      "value_egp": 1.0,
+      "diameter_mm": 24.16,
+      "colour": "bimetal",
+      "b_centre": 38.0,
+      "b_ring": -2.0,
+      "centre_px": [
+        753.0,
+        775.1
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "1egp",
+      "value_egp": 1.0,
+      "diameter_mm": 24.09,
+      "colour": "bimetal",
+      "b_centre": 36.0,
+      "b_ring": -1.0,
+      "centre_px": [
+        404.9,
+        638.1
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "25pt",
+      "value_egp": 0.25,
+      "diameter_mm": 20.4,
+      "colour": "silver",
+      "b_centre": -2.0,
+      "b_ring": -2.0,
+      "centre_px": [
+        1305.9,
+        270.9
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "25pt",
+      "value_egp": 0.25,
+      "diameter_mm": 20.36,
+      "colour": "silver",
+      "b_centre": -2.0,
+      "b_ring": -2.0,
+      "centre_px": [
+        1279.6,
+        749.4
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "25pt",
+      "value_egp": 0.25,
+      "diameter_mm": 20.38,
+      "colour": "silver",
+      "b_centre": -2.0,
+      "b_ring": -2.0,
+      "centre_px": [
+        1355.8,
+        986.6
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "1egp",
+      "value_egp": 1.0,
+      "diameter_mm": 24.01,
+      "colour": "bimetal",
+      "b_centre": 34.0,
+      "b_ring": -1.0,
+      "centre_px": [
+        191.7,
+        218.3
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "50pt",
+      "value_egp": 0.5,
+      "diameter_mm": 22.2,
+      "colour": "gold",
+      "b_centre": 39.0,
+      "b_ring": 39.0,
+      "centre_px": [
+        802.6,
+        898.2
+      ],
+      "flag": ""
+    }
+  ]
+}
