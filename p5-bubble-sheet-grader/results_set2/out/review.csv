@@ -1,0 +1,31 @@
+file,student_id,item,reason
+sheet_000.jpg,455839,Q7,faint or partial mark on A
+sheet_000.jpg,455839,Q9,faint or partial mark on D
+sheet_000.jpg,455839,Q13,multiple marks: D+E
+sheet_001.jpg,023807,Q6,multiple marks: C+E
+sheet_001.jpg,023807,Q10,faint or partial mark on B
+sheet_001.jpg,023807,Q12,multiple marks: B+D
+sheet_001.jpg,023807,Q23,multiple marks: D+E
+sheet_001.jpg,023807,Q33,multiple marks: A+D
+sheet_001.jpg,023807,Q40,mark on B plus a partial mark on E
+sheet_002.jpg,581149,Q4,faint or partial mark on A
+sheet_002.jpg,581149,Q5,faint or partial mark on E
+sheet_002.jpg,581149,Q15,faint or partial mark on D
+sheet_002.jpg,581149,Q16,faint or partial mark on B
+sheet_002.jpg,581149,Q19,mark on E plus a partial mark on D
+sheet_003.jpg,612639,Q7,faint or partial mark on A
+sheet_003.jpg,612639,Q26,faint or partial mark on C
+sheet_003.jpg,612639,Q38,mark on C plus a partial mark on D
+sheet_004.jpg,756004,Q7,multiple marks: B+C
+sheet_004.jpg,756004,Q14,faint or partial mark on B
+sheet_004.jpg,756004,Q22,faint or partial mark on E
+sheet_004.jpg,756004,Q28,multiple marks: A+E
+sheet_004.jpg,756004,Q32,faint or partial mark on B
+sheet_005.jpg,298435,Q6,multiple marks: C+D
+sheet_005.jpg,298435,Q28,multiple marks: A+D
+sheet_006.jpg,027402,Q2,multiple marks: B+E
+sheet_006.jpg,027402,Q8,faint or partial mark on A
+sheet_006.jpg,027402,Q16,mark on E plus a partial mark on B
+sheet_006.jpg,027402,Q37,faint or partial mark on B
+sheet_007.jpg,453004,Q35,faint or partial mark on C
+sheet_007.jpg,453004,Q40,multiple marks: B+E

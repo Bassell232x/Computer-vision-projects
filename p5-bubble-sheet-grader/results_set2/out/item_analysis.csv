@@ -1,0 +1,41 @@
+question,key,facility,discrimination,point_biserial,A,B,C,D,E,blank,review,notes
+1,E,0.75,0.5,0.655,0,0,1,1,6,0,0,
+2,A,0.25,0.5,0.61,2,0,0,0,4,1,1,hard; more students chose E than the key A
+3,A,0.5,1.0,0.922,4,0,4,0,0,0,0,
+4,D,0.5,1.0,0.6,2,0,0,4,1,0,1,
+5,B,0.25,1.0,0.701,0,2,3,2,0,0,1,hard; more students chose C than the key B
+6,C,0.0,0.0,nan,3,2,0,1,0,0,2,weak discrimination; hard; more students chose A than the key C
+7,A,0.375,0.5,0.62,3,0,0,2,0,0,3,
+8,B,0.125,0.5,0.466,1,1,0,5,0,0,1,hard; more students chose D than the key B
+9,D,0.875,-0.5,-0.48,0,0,0,7,0,0,1,NEGATIVE discrimination: check the answer key
+10,B,0.25,0.5,0.58,1,2,4,0,0,0,1,hard; more students chose C than the key B
+11,E,0.625,1.0,0.819,0,3,0,0,5,0,0,
+12,D,0.125,0.0,0.312,1,1,4,1,0,0,1,weak discrimination; hard; more students chose C than the key D
+13,D,0.25,0.5,0.61,0,0,3,2,2,0,1,hard; more students chose C than the key D
+14,E,0.125,0.5,0.466,1,5,0,0,1,0,1,hard; more students chose B than the key E
+15,D,0.625,1.0,0.709,1,0,0,5,1,0,1,
+16,A,0.375,1.0,0.702,3,0,1,0,2,0,2,
+17,E,0.75,1.0,0.655,1,0,1,0,6,0,0,
+18,D,0.5,1.0,0.6,1,0,0,4,3,0,0,
+19,A,0.375,1.0,0.868,3,2,0,0,2,0,1,
+20,B,0.375,1.0,0.702,0,3,0,2,3,0,0,
+21,A,0.625,1.0,0.819,5,0,0,2,1,0,0,
+22,E,0.625,1.0,0.819,0,0,0,1,5,1,1,
+23,D,0.75,0.0,0.007,1,0,0,6,0,0,1,weak discrimination
+24,E,0.25,0.5,0.4,3,1,1,1,2,0,0,hard; more students chose A than the key E
+25,B,0.375,1.0,0.868,3,3,1,1,0,0,0,
+26,D,0.5,1.0,0.548,1,0,0,4,2,0,1,
+27,D,0.0,0.0,nan,2,4,1,0,1,0,0,weak discrimination; hard; more students chose B than the key D
+28,D,0.625,0.5,0.332,0,1,0,5,0,0,2,
+29,A,0.0,0.0,nan,0,2,2,1,3,0,0,weak discrimination; hard; more students chose E than the key A
+30,C,0.0,0.0,nan,2,4,0,1,0,1,0,weak discrimination; hard; more students chose B than the key C
+31,D,0.0,0.0,nan,0,0,1,0,4,3,0,weak discrimination; hard; more students chose E than the key D
+32,E,0.375,1.0,0.868,2,0,0,1,3,1,1,
+33,D,0.625,0.5,0.227,0,2,0,5,0,0,1,
+34,C,0.625,0.5,0.709,2,0,5,1,0,0,0,
+35,C,0.375,1.0,0.868,3,1,3,0,0,0,1,
+36,B,0.5,1.0,0.922,1,4,3,0,0,0,0,
+37,A,0.75,0.5,0.655,6,1,0,0,0,0,1,
+38,B,0.25,1.0,0.701,4,2,1,0,0,0,1,hard; more students chose A than the key B
+39,A,0.25,1.0,0.701,2,0,3,1,2,0,0,hard; more students chose C than the key A
+40,B,0.375,0.0,0.272,1,3,1,0,1,0,2,weak discrimination

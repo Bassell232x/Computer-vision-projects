@@ -1,0 +1,15 @@
+sheet_000.jpg            ID   455839   28/40  review 3: Q7: faint or partial mark on A; Q9: faint or partial mark on D; Q13: multiple marks: D+E
+sheet_001.jpg            ID   023807   29/40  review 6: Q6: multiple marks: C+E; Q10: faint or partial mark on B; Q12: multiple marks: B+D ...
+sheet_002.jpg            ID   581149   11/40  review 5: Q4: faint or partial mark on A; Q5: faint or partial mark on E; Q15: faint or partial mark on D ...
+sheet_003.jpg            ID   612639    7/40  review 3: Q7: faint or partial mark on A; Q26: faint or partial mark on C; Q38: mark on C plus a partial mark on D
+sheet_004.jpg            ID   756004    7/40  review 5: Q7: multiple marks: B+C; Q14: faint or partial mark on B; Q22: faint or partial mark on E ...
+sheet_005.jpg            ID   298435   25/40  review 2: Q6: multiple marks: C+D; Q28: multiple marks: A+D
+sheet_006.jpg            ID   027402    1/40  review 4: Q2: multiple marks: B+E; Q8: faint or partial mark on A; Q16: mark on E plus a partial mark on B ...
+sheet_007.jpg            ID   453004   19/40  review 2: Q35: faint or partial mark on C; Q40: multiple marks: B+E
+
+8 sheets in the statistics (blank sheets left out): mean 15.9/40, median 15, KR-20 reliability 0.96
+  (item statistics are noisy below ~20 sheets: the top/bottom 27% groups are tiny)
+  Q9: NEGATIVE discrimination: check the answer key  (p=0.875, D=-0.5)
+  (all per-question notes in results_set2/out/item_analysis.csv)
+30 item(s) need review -> results_set2/out/review.csv
+results -> results_set2/out/
